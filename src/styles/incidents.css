@@ -1,0 +1,118 @@
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #555;
+  background-color: hwb(0 22% 78%);
+  color:#e0e0e0
+}
+
+.incidents-container {
+  max-width: 100%;
+  margin: 24px auto;
+}
+
+.incidents-title {
+  margin-bottom: 16px;
+  font-size: 1.5rem;
+  padding:0 16px
+}
+
+/* Status messages */
+
+.status-message {
+  padding: 16px;
+}
+
+.status-error {
+  color: #b00020;
+}
+
+/* Table layout */
+
+.incidents-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.incidents-table th,
+.incidents-table td {
+  padding: 8px 12px;
+  text-align: left;
+  border-bottom: 1px solid #626262;
+}
+
+.incidents-table th {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #e0e0e0;
+  background-color: #555;
+}
+
+
+.incidents-row:hover {
+  background-color: #000;
+  cursor: pointer;
+}
+
+.priority-icon {
+  display: block;
+}
+
+/* List layout for mobile */
+
+.incidents-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.incidents-list-item {
+  border-top: 1px solid #626262;;
+  padding: 12px;
+  margin-bottom: 12px;
+  transition: background-color 0.15s ease;
+}
+.incidents-list-inner {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.incidents-list-icon {
+  margin-top: 2px; /* nudges icon down a bit to align with text */
+}
+
+.incidents-list-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.incidents-list-item:hover {
+  background-color: #000000;
+}
+
+.incidents-list-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.incidents-list-title {
+  font-weight: 600;
+}
+
+.incidents-list-body {
+  font-size: 0.9rem;
+}
+
+.incidents-list-row {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 2px;
+}
+
+.incidents-list-label {
+  font-weight: 600;
+}
